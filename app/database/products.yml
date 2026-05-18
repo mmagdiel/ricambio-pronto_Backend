@@ -1,0 +1,108 @@
+# schema files add auto-increments and timestamps by default
+
+# you can add all the columns you want under the columns key
+columns:
+  id: integer
+  reference: string
+  description: string
+  vehicle_id: integer
+
+# seeds are optional and can be used to populate the database with dummy data
+seeds:
+  data:
+    - id: 1
+      vehicle_id: 1
+      reference: VKR164011
+      description: BUJIA VKR CHEVROLET IRI CRUZE 1.4 TURBO ONIX 1.0 TURBO TRACKER 1.2 TURBO EQUINOX 1.5
+    - id: 2
+      vehicle_id: 1
+      reference: VKR722001
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 3
+      vehicle_id: 1
+      reference: VKR712008
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 4
+      vehicle_id: 2
+      reference: VKR163076
+      description: BOBINA VKR CHEVROLET CAPTIVA 1.5 TURBO TIPO LAPIZ
+    - id: 5
+      vehicle_id: 2
+      reference: VKR722002
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 6
+      vehicle_id: 2
+      reference: VKR712009
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 7
+      vehicle_id: 3
+      reference: ACD000190
+      description: F AIRE ACD RENAULT LOGAN/ MEGANE/ DUSTER PONQUE
+    - id: 8
+      vehicle_id: 3
+      reference: VKR722003
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 9
+      vehicle_id: 3
+      reference: VKR712010
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 10
+      vehicle_id: 4
+      reference: JPN431066
+      description: PAST DELT JPN MAZDA 3 1.6-2.0 BK-BL ALL NEW 2004-2014/ ECOSPORT 2.0 4X2 2006-2015 SEMI
+    - id: 11
+      vehicle_id: 4
+      reference: VKR722004
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 12
+      vehicle_id: 4
+      reference: VKR712011
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 13
+      vehicle_id: 5
+      reference: VKR322098
+      description: AMORT DELT VKR HYUNDAI TUCSON 1GEN 2004-2010 (JM)/ SPORTAGE 2GEN 2004-2010 DER
+    - id: 14
+      vehicle_id: 5
+      reference: VKR722005
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 15
+      vehicle_id: 5
+      reference: VKR712012
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 16
+      vehicle_id: 6
+      reference: '88863336'
+      description: REFRI ACD GALON 50/50 NARANJA DEXCOOL 250,000 KM (6)
+    - id: 17
+      vehicle_id: 6
+      reference: VKR722006
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 18
+      vehicle_id: 6
+      reference: VKR712013
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 19
+      vehicle_id: 7
+      reference: '52135480'
+      description: KIT EMBRAGUE ISU CHEVROLET NPR NQR REWARD
+    - id: 20
+      vehicle_id: 7
+      reference: VKR722007
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 21
+      vehicle_id: 7
+      reference: VKR712014
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML
+    - id: 22
+      vehicle_id: 8
+      reference: VKR132042
+      description: TERM VKR ISUZU NKR LUV 2.5-2.8
+    - id: 23
+      vehicle_id: 8
+      reference: VKR722008
+      description: L FRENOS VKR 240CC DOT4 262 °C
+    - id: 24
+      vehicle_id: 8
+      reference: VKR712015
+      description: SPRAY VKR THROTTLE BODY & AIR INTAKE VALVE CLEANER/ LIMPIADOR CUERPO ACELERACION 450ML

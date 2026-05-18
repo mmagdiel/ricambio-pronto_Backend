@@ -1,0 +1,72 @@
+# schema files add auto-increments and timestamps by default
+
+# you can add all the columns you want under the columns key
+columns:
+  id: integer
+  brand: string
+  model: string
+  year: 
+    type: integer
+    nullable: true  
+  engine: 
+    type: string
+    nullable: true  
+  type:
+    type: string
+    nullable: true  
+
+# you can add foreign ids for other models under the relationships key key
+#relationships:
+#  - Product
+
+# seeds are optional and can be used to populate the database with dummy data
+seeds:
+  data:
+    - id: 1
+      type: AUTOMOVIL
+      brand: CHEVROLET
+      year: 2022
+      model: ONIX
+      engine: '1'
+    - id: 2
+      type: CAMIONETA
+      brand: CHEVROLET
+      year: 2024
+      model: CAPTIVA
+      engine: '1.5'
+    - id: 3
+      type: AUTOMOVIL
+      brand: RENAULT
+      year: 2014
+      model: LOGAN
+      engine: 1.6 16V
+    - id: 4
+      type: AUTOMOVIL
+      brand: MAZDA
+      year: 2008
+      model: '3'
+      engine: '1.6'
+    - id: 5
+      type: CAMIONETA
+      brand: HYUNDAI
+      year: 2007
+      model: TUCSON
+      engine: '2'
+    - id: 6
+      type: CAMIONETA
+      brand: VOLKSWAGEN
+      year: 2014
+      model: AMAROK
+      engine: '2'
+    - id: 7
+      type: CAMION
+      brand: CHEVROLET
+      year: 2015
+      model: NPR RWD
+      engine: '4'
+    - id: 8
+      type: CAMION
+      brand: CHEVROLET
+      year: 2010
+      model: NKR
+      engine: '3'

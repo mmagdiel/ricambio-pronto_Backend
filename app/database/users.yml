@@ -1,0 +1,22 @@
+remember_token: true
+
+columns:
+  name: string
+  email:
+    type: string
+    unique: true
+  email_verified_at:
+    type: timestamp
+    nullable: true
+  password: string
+  leaf_auth_user_roles: string
+
+seeds:
+  count: 1
+  truncate: true
+  data:
+    name: 'Marife Reyes'
+    email: 'c.operacionesymercadeo@colsaisa.com'
+    password: '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi' # password
+    email_verified_at: '@tick.format:YYYY-MM-DD HH:mm:ss'
+    leaf_auth_user_roles: '["admin"]'

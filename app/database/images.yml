@@ -1,0 +1,7 @@
+timestamps: false
+
+# you can add all the columns you want under the columns key
+columns:
+  name: 
+    type: string
+    nullable: true
