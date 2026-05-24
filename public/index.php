@@ -25,7 +25,8 @@ chdir($appPath);
 |
 */
 require "$appPath/vendor/autoload.php";
-
+// Debe estar antes de inicializar la app
+Dotenv\Dotenv::createImmutable(__DIR__ . '/../')->load();
 /*
 |--------------------------------------------------------------------------
 | Load application paths

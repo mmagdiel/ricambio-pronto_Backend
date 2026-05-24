@@ -2,7 +2,6 @@
 
 # you can add all the columns you want under the columns key
 columns:
-  id: integer
   reference: string
   description: string
   vehicle_id: integer

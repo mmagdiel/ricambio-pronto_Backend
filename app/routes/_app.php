@@ -1,5 +1,11 @@
 <?php
 
 app()->get('/', function () {
-    response()->json(['message' => 'Congrats!! You\'re on Leaf MVC']);
+    response()->json(['ping' => 'pong']);
 });
+
+app()->get('/brands', 'BrandsController@index');
+
+app()->get('/vehicles/{brand}', 'VehiclesController@showdBy');
+
+app()->get('/parts/{name}', 'PartsController@showBy');
